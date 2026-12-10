@@ -1,0 +1,85 @@
+.rag-app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1a1a1a;
+}
+
+h1 { font-size: 1.5rem; margin-bottom: 4px; }
+h2 { font-size: 1rem; color: #555; margin: 20px 0 8px; }
+
+.ingest-panel, .chat-panel {
+  background: #f7f7f8;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+textarea, input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+button {
+  margin-top: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+button:disabled { background: #9ab4e8; cursor: default; }
+
+.status { font-size: 0.85rem; color: #555; margin-top: 6px; }
+
+.messages {
+  max-height: 320px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.msg { padding: 8px 0; border-bottom: 1px solid #eaeaea; font-size: 0.92rem; }
+.msg.user { color: #1a1a1a; }
+.msg.assistant { color: #1a3d7c; }
+
+.source { font-size: 0.78rem; color: #666; padding: 4px 0; }
+
+.input-row { display: flex; gap: 8px; }
+.input-row input { flex: 1; }
+.input-row button { margin-top: 0; }
+
+.ingest-panel input,
+.ingest-panel textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+.checkbox {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9em;
+}
+
+.mode-toggle {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  font-size: 0.9em;
+}
+
+.steps {
+  margin: 4px 0;
+  padding-left: 20px;
+  font-size: 0.85em;
+}

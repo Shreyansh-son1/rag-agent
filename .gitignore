@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# env files with real secrets — never commit these
+.env
+.env.local
+
+# build output
+dist/
+build/
+
+# logs / OS junk
+*.log
+.DS_Store
